@@ -39,9 +39,10 @@ Gambar: anak kucing abu-abu mengintip dari kotak kardus, dua cakar di tepi kotak
 
 - Repo: https://github.com/rismzz/u-mfnakmal-cutest-cat-photo-contest-a8f65d39 (PUBLIC, branch main)
 - Commit kode: fa68bfe058b01bd5c22f0dbebe352ded1a3f5520
-- Commit final (termasuk STATUS.md): (diisi setelah push)
+- Commit final (termasuk STATUS.md): f17026abc1649e67d5c42cba218af888b43ba738 (= remote HEAD, terverifikasi via git ls-remote)
 - `.makefun/owner.json` sudah ada di repo.
-- About repo: homepage https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39 + topic makefun (diatur setelah push; verifikasi di bawah).
+- About repo: homepage https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39 + topic makefun + visibility PUBLIC — TERVERIFIKASI via `gh repo view --json homepageUrl,repositoryTopics,visibility`.
+- `git ls-files`: hanya .gitignore, .makefun/owner.json, LICENSE, README.md, STATUS.md, main.py — kit/ 0 file (tidak ikut commit).
 
 ## Bundle — BELUM (agen utama)
 
